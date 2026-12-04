@@ -1,12 +1,16 @@
 {
   "generatedAt": "2026-12-04T08:45:00Z",
   "ownerEmail": "subilosichembe180@gmail.com",
+  "audioFile": "audio/briefing-2026-12-04.mp3",
   "forex": {
     "pair": "USD/ZMW",
     "rate": 21.16,
     "previousClose": 18.89,
     "previousLabel": "Aug 31 briefing",
-    "dayRange": { "low": 21.16, "high": 21.16 },
+    "dayRange": {
+      "low": 21.16,
+      "high": 21.16
+    },
     "asOf": "2026-12-04",
     "source": "Mid-market reference (open.er-api.com, refreshed daily). Bank of Zambia's site (boz.zm) only renders via JavaScript and returned 'Loading Website...' to automated fetches, so the official BoZ average rate could not be read directly.",
     "sourceUrl": "https://www.boz.zm/average-exchange-rates.htm",
@@ -17,25 +21,85 @@
     "totalThreads": 116,
     "unreadCount": 112,
     "needsAttention": [
-      { "subject": "[Action required] Reset a compromised password (x3)", "from": "Cloudflare", "reason": "A password you reused appeared in a breach on another service. Reset your Cloudflare password and anywhere else you used it, and turn on 2FA.", "priority": "high" },
-      { "subject": "Binance: release crypto for P2P orders 1168 (84.94 USDT) and 0992", "from": "Binance", "reason": "Buyers marked these orders as paid on 2 Dec. Check the money actually landed before releasing, or confirm you already did.", "priority": "high" },
-      { "subject": "New invoice 9553819716776450 + Payment completed / receipt", "from": "Zambia government eServices (Ministry of Finance)", "reason": "Government invoice raised 2 Dec, marked important. A payment receipt also came in; check it covers this invoice.", "priority": "medium" },
-      { "subject": "TronScan alert: 1,000 USDT transferred", "from": "TronScan", "reason": "A 1,000 USDT on-chain transfer was flagged on your watched wallet. Check that you or your team made it.", "priority": "medium" },
-      { "subject": "Zambia e-GP: Nakonde One-Stop Border Post - closing date extended, Addenda 3 & 4", "from": "ZPPA e-GP", "reason": "Only relevant if you're bidding. The deadline moved and new addenda are attached.", "priority": "medium" },
-      { "subject": "New login alerts - Tayant Exchange (x4) and Zanaco Internet Banking (x3)", "from": "Tayant Exchange / Zanaco", "reason": "Several login notifications this week. Confirm they were all you.", "priority": "low" }
+      {
+        "subject": "[Action required] Reset a compromised password (x3)",
+        "from": "Cloudflare",
+        "reason": "A password you reused appeared in a breach on another service. Reset your Cloudflare password and anywhere else you used it, and turn on 2FA.",
+        "priority": "high"
+      },
+      {
+        "subject": "Binance: release crypto for P2P orders 1168 (84.94 USDT) and 0992",
+        "from": "Binance",
+        "reason": "Buyers marked these orders as paid on 2 Dec. Check the money actually landed before releasing, or confirm you already did.",
+        "priority": "high"
+      },
+      {
+        "subject": "New invoice 9553819716776450 + Payment completed / receipt",
+        "from": "Zambia government eServices (Ministry of Finance)",
+        "reason": "Government invoice raised 2 Dec, marked important. A payment receipt also came in; check it covers this invoice.",
+        "priority": "medium"
+      },
+      {
+        "subject": "TronScan alert: 1,000 USDT transferred",
+        "from": "TronScan",
+        "reason": "A 1,000 USDT on-chain transfer was flagged on your watched wallet. Check that you or your team made it.",
+        "priority": "medium"
+      },
+      {
+        "subject": "Zambia e-GP: Nakonde One-Stop Border Post - closing date extended, Addenda 3 & 4",
+        "from": "ZPPA e-GP",
+        "reason": "Only relevant if you're bidding. The deadline moved and new addenda are attached.",
+        "priority": "medium"
+      },
+      {
+        "subject": "New login alerts - Tayant Exchange (x4) and Zanaco Internet Banking (x3)",
+        "from": "Tayant Exchange / Zanaco",
+        "reason": "Several login notifications this week. Confirm they were all you.",
+        "priority": "low"
+      }
     ],
-    "lowPriorityCategories": ["Binance withdrawal/deposit confirmations", "ZamFit seller approval (Drip HQ)", "Airtel bundle expiry", "Newsletters (Peachscore, BongoHive Hive, LinkedIn, Premier League, YouVersion)", "Black Friday / Cyber Week promotions"]
+    "lowPriorityCategories": [
+      "Binance withdrawal/deposit confirmations",
+      "ZamFit seller approval (Drip HQ)",
+      "Airtel bundle expiry",
+      "Newsletters (Peachscore, BongoHive Hive, LinkedIn, Premier League, YouVersion)",
+      "Black Friday / Cyber Week promotions"
+    ]
   },
   "calendar": {
     "calendarId": "subilosichembe180@gmail.com",
     "timeZone": "Africa/Maputo",
     "upcoming": [
-      { "summary": "Follow up ZRA - Mali Pay TPIN", "start": "2026-12-04T09:00:00+02:00", "allDay": false },
-      { "summary": "Monthly licence and budget review", "start": "2026-12-04T10:00:00+02:00", "allDay": false },
-      { "summary": "Weekly CEO KPI review", "start": "2026-12-07T08:00:00+02:00", "allDay": false },
-      { "summary": "Follow up ZRA - Mali Pay TPIN", "start": "2026-12-07T09:00:00+02:00", "allDay": false },
-      { "summary": "Zambia investment conference - Ciela Resort, Lusaka (9-11 Dec)", "start": "2026-12-09", "allDay": true },
-      { "summary": "Banana chill", "start": "2026-12-12", "allDay": true }
+      {
+        "summary": "Follow up ZRA - Mali Pay TPIN",
+        "start": "2026-12-04T09:00:00+02:00",
+        "allDay": false
+      },
+      {
+        "summary": "Monthly licence and budget review",
+        "start": "2026-12-04T10:00:00+02:00",
+        "allDay": false
+      },
+      {
+        "summary": "Weekly CEO KPI review",
+        "start": "2026-12-07T08:00:00+02:00",
+        "allDay": false
+      },
+      {
+        "summary": "Follow up ZRA - Mali Pay TPIN",
+        "start": "2026-12-07T09:00:00+02:00",
+        "allDay": false
+      },
+      {
+        "summary": "Zambia investment conference - Ciela Resort, Lusaka (9-11 Dec)",
+        "start": "2026-12-09",
+        "allDay": true
+      },
+      {
+        "summary": "Banana chill",
+        "start": "2026-12-12",
+        "allDay": true
+      }
     ],
     "note": "The ZRA TPIN follow-up repeats every Mon/Wed/Fri at 09:00 until the TPIN is issued. Weekly CEO KPI review is every Monday at 08:00."
   },
@@ -45,9 +109,23 @@
     "tab": "August",
     "period": "2026-08-03 to 2026-08-31",
     "approxTransactionCount": "113",
-    "zambiaLeg": { "currency": "ZMW", "inflow": 160871.00, "outflow": 141564.71, "revenue": 1114.56, "fees": 273.90, "profit": 840.66 },
-    "russiaLeg": { "currency": "ZMW-equivalent", "inflow": 544875.20, "outflow": 703200.43, "revenue": 12200.34, "fees": 0, "profit": 12200.34 },
-    "closingBalanceZMW": 24488.00,
+    "zambiaLeg": {
+      "currency": "ZMW",
+      "inflow": 160871.0,
+      "outflow": 141564.71,
+      "revenue": 1114.56,
+      "fees": 273.9,
+      "profit": 840.66
+    },
+    "russiaLeg": {
+      "currency": "ZMW-equivalent",
+      "inflow": 544875.2,
+      "outflow": 703200.43,
+      "revenue": 12200.34,
+      "fees": 0,
+      "profit": 12200.34
+    },
+    "closingBalanceZMW": 24488.0,
     "note": "113 ledger rows with money moving in August, excluding the opening balance and Nyambe's investment. The 'August' tab now also continues through Sept (91), Oct (118) and Nov (93), so the header totals at the top of the tab cover all four months, not just August."
   }
 }

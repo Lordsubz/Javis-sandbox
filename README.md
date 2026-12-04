@@ -49,7 +49,8 @@ and dropped in place. The current file was populated from a real pull on
   entirely in the browser. Voice **output** uses the browser's built-in
   `speechSynthesis` API so the page works offline with no API key. A
   higher-quality ElevenLabs narration of this same briefing was generated
-  separately and sent alongside this dashboard — wiring a real TTS API key
+  separately and is saved under `audio/`; the wake trigger plays it when
+  `audioFile` is set in `briefing.json` (browser TTS is the fallback). Wiring a real TTS API key
   into the page itself was left out on purpose so nothing here silently
   spends the user's API credits.
 - **Not implemented:** an actual scheduler that refreshes `briefing.json`
