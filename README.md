@@ -35,7 +35,7 @@ from client-side JavaScript. Instead, `briefing.json` is meant to be
 regenerated periodically by a backend job (e.g. a scheduled Claude session,
 or a small script using the Gmail/Calendar/Drive APIs and a forex source)
 and dropped in place. The current file was populated from a real pull on
-2026-08-31.
+2026-12-07.
 
 ## What's simulated vs. real right now
 
@@ -46,12 +46,11 @@ and dropped in place. The current file was populated from a real pull on
   couldn't be scraped directly — see the `forex.source` field).
 - **Client-side, browser-only:** the clap detector (Web Audio API amplitude
   spikes) and the wake-phrase listener (`webkitSpeechRecognition`) run
-  entirely in the browser. Voice **output** uses the browser's built-in
-  `speechSynthesis` API so the page works offline with no API key. A
-  higher-quality ElevenLabs narration of this same briefing was generated
-  separately and sent alongside this dashboard — wiring a real TTS API key
-  into the page itself was left out on purpose so nothing here silently
-  spends the user's API credits.
+  entirely in the browser. Voice **output** plays the pre-rendered narration
+  `data/briefing.mp3` when it exists, and falls back to the browser's
+  built-in `speechSynthesis` otherwise. The 2026-12-07 narration was made
+  offline with Piper TTS (en_GB "alan" voice), because the ElevenLabs
+  account had run out of credits (755 left, 2,355 needed).
 - **Not implemented:** an actual scheduler that refreshes `briefing.json`
   automatically. Wire that up with a cron job or a scheduled Claude Code
   session that re-runs the same four lookups and overwrites the file.
