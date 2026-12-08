@@ -35,15 +35,16 @@ from client-side JavaScript. Instead, `briefing.json` is meant to be
 regenerated periodically by a backend job (e.g. a scheduled Claude session,
 or a small script using the Gmail/Calendar/Drive APIs and a forex source)
 and dropped in place. The current file was populated from a real pull on
-2026-08-31.
+2026-12-08.
 
 ## What's simulated vs. real right now
 
 - **Real, as of generation time:** the forex rate, email summary, calendar
   events, and Tayant Pay ledger totals in `data/briefing.json` all came from
   live Gmail, Google Calendar, and Google Drive lookups, plus a web search
-  for the USD/ZMW rate (Bank of Zambia's own site is JS-rendered and
-  couldn't be scraped directly — see the `forex.source` field).
+  for the USD/ZMW rate. Bank of Zambia's site is JS-rendered, so the rate is
+  read by rendering boz.zm/markets-securities/boz-exchange-rates in a headless
+  browser.
 - **Client-side, browser-only:** the clap detector (Web Audio API amplitude
   spikes) and the wake-phrase listener (`webkitSpeechRecognition`) run
   entirely in the browser. Voice **output** uses the browser's built-in
