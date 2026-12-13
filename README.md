@@ -35,7 +35,7 @@ from client-side JavaScript. Instead, `briefing.json` is meant to be
 regenerated periodically by a backend job (e.g. a scheduled Claude session,
 or a small script using the Gmail/Calendar/Drive APIs and a forex source)
 and dropped in place. The current file was populated from a real pull on
-2026-08-31.
+2026-12-13 (BoZ rate scraped directly from boz.zm with headless Chromium).
 
 ## What's simulated vs. real right now
 
@@ -48,8 +48,9 @@ and dropped in place. The current file was populated from a real pull on
   spikes) and the wake-phrase listener (`webkitSpeechRecognition`) run
   entirely in the browser. Voice **output** uses the browser's built-in
   `speechSynthesis` API so the page works offline with no API key. A
-  higher-quality ElevenLabs narration of this same briefing was generated
-  separately and sent alongside this dashboard — wiring a real TTS API key
+  recorded narration of the same script is in `data/briefing.mp3`
+  (`data/briefing-script.txt` is the text), and the page reads
+  `spokenScript` from `briefing.json` — wiring a real TTS API key
   into the page itself was left out on purpose so nothing here silently
   spends the user's API credits.
 - **Not implemented:** an actual scheduler that refreshes `briefing.json`
