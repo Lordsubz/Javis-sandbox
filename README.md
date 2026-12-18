@@ -35,7 +35,8 @@ from client-side JavaScript. Instead, `briefing.json` is meant to be
 regenerated periodically by a backend job (e.g. a scheduled Claude session,
 or a small script using the Gmail/Calendar/Drive APIs and a forex source)
 and dropped in place. The current file was populated from a real pull on
-2026-08-31.
+2026-12-18. If `spokenBriefing` is set in the JSON, the page reads that
+script aloud instead of building one from the fields.
 
 ## What's simulated vs. real right now
 
@@ -43,7 +44,11 @@ and dropped in place. The current file was populated from a real pull on
   events, and Tayant Pay ledger totals in `data/briefing.json` all came from
   live Gmail, Google Calendar, and Google Drive lookups, plus a web search
   for the USD/ZMW rate (Bank of Zambia's own site is JS-rendered and
-  couldn't be scraped directly — see the `forex.source` field).
+  now read straight from boz.zm's own JSON feed:
+  `https://www.boz.zm/api/v1/views/boz_zmw_usd_daily_exchange_rates` for the
+  daily USD/ZMW fixings and
+  `https://www.boz.zm/jsonapi/node/exchange_rates?include=field_average_exchange_rates&sort=-created&page[limit]=1`
+  for the published average rates).
 - **Client-side, browser-only:** the clap detector (Web Audio API amplitude
   spikes) and the wake-phrase listener (`webkitSpeechRecognition`) run
   entirely in the browser. Voice **output** uses the browser's built-in
